@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
+  agentRules: false,
   async redirects() {
     return [
       ...["cv.cbell.co.za", "cv.connorbell.co.za"].map((host) => ({

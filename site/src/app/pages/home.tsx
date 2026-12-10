@@ -5,13 +5,13 @@ import { useEffect, useRef, useState } from "react";
 import { Slider } from "@/components/ui/slider";
 
 const aboutMeDetails = [
-  "BSc Computer Science student.",
-  "Final year BSc Computer Science student.",
-  "Final year BSc Computer Science student at the University of Pretoria.",
-  "Final year BSc Computer Science student at the University of Pretoria, passionate about software engineering.",
-  "I'm a dedicated, driven, and disciplined final year BSc Computer Science student at the University of Pretoria, passionate about full-stack software development.",
-  "I'm a dedicated, driven, and disciplined final year BSc Computer Science student at the University of Pretoria, passionate about full-stack software development. I'm especially interested in UI/UX design.",
-  "I'm a final year BSc Computer Science student at the University of Pretoria, from Johannesburg, South Africa. I've always been fascinated by computers and I'm passionate about full-stack software development, especially UI/UX design. I enjoy combining problem-solving with creativity to build applications that are both functional and enjoyable to use. I also love cycling and enjoy challenging myself both on and off the bike.",
+  "BSc Computer Science graduate.",
+  "BSc Computer Science graduate from the University of Pretoria.",
+  "Graduate Software Engineer at Gendac.",
+  "I'm a BSc Computer Science graduate from the University of Pretoria and a Graduate Software Engineer at Gendac.",
+  "I'm a motivated and hardworking BSc Computer Science graduate from the University of Pretoria and a Graduate Software Engineer at Gendac.",
+  "I'm a motivated and hardworking BSc Computer Science graduate from the University of Pretoria and a Graduate Software Engineer at Gendac. I'm passionate about full-stack software development, with a particular interest in UI/UX design and cybersecurity.",
+  "I'm a BSc Computer Science graduate from the University of Pretoria and a Graduate Software Engineer at Gendac. I'm passionate about full-stack software development, with a particular interest in UI/UX design and cybersecurity. I enjoy combining problem-solving with creativity to build applications that are functional, secure, and enjoyable to use. I also love cycling and enjoy challenging myself both on and off the bike.",
 ];
 
 const aboutMeMarkers = aboutMeDetails.slice(1).map((_, index) => index + 0.5);

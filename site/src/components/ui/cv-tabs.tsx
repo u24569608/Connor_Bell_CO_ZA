@@ -8,6 +8,7 @@ import AwardItem from "@/components/ui/award-item";
 import EducationItem from "@/components/ui/education-item";
 import ExperienceItem from "@/components/ui/experience-item";
 import SocialLinks from "@/components/ui/social-links";
+import ViewDocumentLink from "@/components/ui/view-document-link";
 import {
   Tabs,
   TabsContent,
@@ -104,6 +105,15 @@ function CVTabs() {
           ref={activeTab === "experience" ? contentRef : undefined}
           value="experience"
         >
+          <ExperienceItem
+            title="Graduate Software Engineer"
+            company="Gendac"
+            companyUrl="https://www.gendac.co.za/"
+            startDate="January 2027"
+            endDate="Present"
+            descriptions={[]}
+          />
+
           <ExperienceItem
             title="Teaching Assistant"
             company="University of Pretoria"
@@ -206,8 +216,21 @@ function CVTabs() {
             certification="BSc Computer Science"
             startDate="February 2024"
             endDate="November 2026"
-            descriptions={[]}
+            descriptions={[
+              "Cumulative GPA of 78%",
+              "COS 301 (Software Engineering) Passed with Distinction",
+              "COS 330 (Computer Security and Ethics) Passed with Distinction",
+              "IMY 310 (Human-Computer Interaction) Passed with Distinction",
+            ]}
           />
+          <div className='-mt-8'>
+            <ViewDocumentLink
+              iconBefore="draft"
+              href="https://document.connorbell.co.za/final-academic-record.pdf"
+              label="View Final Academic Record"
+              iconAfter="north_east"
+            />
+          </div>
           <EducationItem
             school="Jeppe High School for Boys"
             schoolUrl="https://www.jeppeboys.co.za/"
@@ -216,6 +239,7 @@ function CVTabs() {
             endDate="November 2023"
             descriptions={["Achieved distinctions in all seven subjects, earned full academic colours, and attained the second-highest overall average. Received awards for the highest achievement in Physical Sciences, Mathematics, Information Technology, and Geography."]}
           />
+          
           <SocialLinks className="flex-col items-start text-black" />
         </CVTabContent>
       </section>
