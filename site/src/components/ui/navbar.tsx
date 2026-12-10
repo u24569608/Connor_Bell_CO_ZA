@@ -80,18 +80,7 @@ function Navbar() {
                   <p className="font-semibold text-[1.1rem]">CONNOR BELL</p>
                   <p className="flex items-center justify-center gap-1.5">
                     <span>
-                      <DrawerClose
-                        nativeButton={false}
-                        render={
-                          <Link
-                            href="/weather/johannesburg"
-                            className="fade-underline underline-offset-5 focus-visible:outline-none motion-reduce:transition-none"
-                          />
-                        }
-                      >
-                        Gauteng
-                      </DrawerClose>
-                      {" – South Africa"}
+                      Gauteng – South Africa
                     </span>
                   </p>
                   <a
